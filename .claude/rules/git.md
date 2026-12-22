@@ -14,13 +14,13 @@
 ## Pull requests
 
 - Une PR = un sujet, de petite taille. Squash merge uniquement : le titre devient le commit sur `main`, donc au format ci-dessus.
-- Description en quatre sections : Pourquoi, Quoi, Comment tester, Impact (ou « Aucun »).
+- Description : suivre `.github/pull_request_template.md`, y compris pour une PR créée par `gh`.
 - Une PR liée à une issue la ferme (`Closes #<numéro>`).
 
 ## Issues
 
-- Titre en anglais, qui décrit le problème et non la solution.
-- Description : Constat, Impact, Pistes, Critères de fin. Une hypothèse est signalée comme telle.
+- Suivre `.github/ISSUE_TEMPLATE/issue.md`, y compris pour une issue créée par `gh`.
+- Titre préfixé par un scope (`[dbt] ...`), omis si le problème est transverse.
 
 ## Garde-fous pour l'agent
 
