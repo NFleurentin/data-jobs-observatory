@@ -43,7 +43,7 @@ flowchart LR
 Pour en savoir plus, voir le dossier [`docs/`](docs/) :
 
 - [Architecture](docs/architecture.md) : parcours des données et modèle
-- [Choix techniques](docs/choix-techniques.md) : décisions et alternatives écartées
+- [Choix techniques](docs/choix-techniques.md) : décisions prises et leurs raisons
 - [Sources de données](docs/sources.md) : périmètre, limites et données personnelles
 
 La configuration du dépôt GitHub est décrite dans [`.github/settings/`](.github/settings/README.md).

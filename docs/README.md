@@ -6,4 +6,4 @@
 | [Choix techniques](choix-techniques.md) | Décisions, raisons et alternatives écartées |
 | [Sources de données](sources.md) | Périmètre, limites et données personnelles |
 
-Ces documents décrivent la cible. L'avancement réel est dans le [README](../README.md#avancement).
+Ces documents sont complétés au fil du développement. L'avancement est dans le [README](../README.md#avancement).
