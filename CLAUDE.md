@@ -25,7 +25,15 @@ Consulter `docs/choix-techniques.md` avant de proposer une alternative : elle a 
 
 ## Règles par outil
 
-Les règles sont dans `.claude/rules/`. Celles d'un outil arrivent avec la première PR qui l'utilise, et portent une clé `paths:` pour n'être chargées que sur ses fichiers.
+Les règles sont dans `.claude/rules/`. Celles d'un outil portent une clé `paths:`, pour n'être chargées que sur ses fichiers :
+
+| Dossier | Règles |
+|---|---|
+| `infra/` | `terraform.md` |
+| `ingestion/` | `dlt.md`, `python.md`, `bigquery.md` |
+| `transformation/` | `dbt.md`, `bigquery.md` |
+| `.github/workflows/` | `github-actions.md` |
+| tout le dépôt | `git.md` |
 
 Une règle ne contient que ce qui est propre à ce dépôt, s'écarte de l'usage courant ou sert de garde-fou. Elle dit quoi faire, avec une raison courte ; l'historique des décisions va dans `docs/`.
 

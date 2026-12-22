@@ -6,7 +6,11 @@
 |---|---|
 | Accès | compte sur francetravail.io, authentification OAuth2 |
 | Contenu | offres actives au moment de l'appel, sans historique |
-| Limite | 3 150 résultats par requête |
+| Limite | 3 150 résultats par requête, le total étant dans l'en-tête `Content-Range` |
+| Pagination | paramètre `range`, par pages de 150 offres au plus |
+| Codes de réponse | 206 : il reste des pages ; 204 : aucun résultat |
+| Offres fermées | non signalées, elles disparaissent simplement des résultats |
+| Doublons | une même offre peut sortir de plusieurs requêtes |
 
 ### Périmètre
 

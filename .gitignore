@@ -17,6 +17,6 @@ target/
 dbt_packages/
 logs/
 
-# Claude Code (réglages personnels)
+# Claude Code : réglages propres à mon poste, à ne pas partager
 .claude/settings.local.json
 CLAUDE.local.md
